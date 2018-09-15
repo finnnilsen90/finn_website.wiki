@@ -1,6 +1,18 @@
 # Goal
 Create a website that displays Finn's career and accomplishments.
 
+# Technical Requirements
+* Front end
+  * Will be built off of react.
+* Back end
+  * Nodejs will be used in the back end using the express module. 
+* Login
+  * For the first stage of this website it will be a gated entry.
+* Database
+  * To store website data postgress sql will be used.
+* Tracking
+  * Google Analytics will be used to track website activity.   
+
 # Pages
 * Home Page
   * This page will be a easy to read low text summary of the website.
