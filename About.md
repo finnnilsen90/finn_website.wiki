@@ -2,6 +2,8 @@
 Create a website that displays Finn's career and accomplishments.
 
 # Technical Requirements
+* Hosting
+  * Heroku will be the platform used to host the website. 
 * Front end
   * Will be built off of react.
 * Back end
