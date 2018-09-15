@@ -14,6 +14,7 @@ Create a website that displays Finn's career and accomplishments.
   * Google Analytics will be used to track website activity.   
 
 # Pages
+* Login Page
 * Home Page
   * This page will be a easy to read low text summary of the website.
 * Resume
