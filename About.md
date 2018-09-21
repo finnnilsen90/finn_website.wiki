@@ -17,6 +17,7 @@ Create a website that displays Finn's career and accomplishments.
 
 # Pages
 * Login Page
+* Request Login
 * Home Page
   * This page will be a easy to read low text summary of the website.
 * Resume
