@@ -37,6 +37,11 @@ Button using background and offset colors, but otherwise has same dimensions and
   * name: Sets the name of the button. 
 
 ## Drop Down
-
+Used to consolidate content on a page.
+* Props
+  * Title: Used to determine the title of the dropdown.
+  * Class: Sets the class of the element to allow it to be independent of other dropdown.
+  * Content: Is the text content displayed on dropdown. 
 
 ## Footer
+This is a static footer that goes on each page. 
