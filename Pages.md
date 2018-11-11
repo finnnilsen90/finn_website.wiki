@@ -8,6 +8,7 @@
 * Order submit (login landing page)
 
 # Gated 
+* Order review page
 * Order submit (login landing page)
 * Create Login
 
@@ -21,3 +22,4 @@
 
 # Admin Only Page
 * Create Login
+* Order review page
