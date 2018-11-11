@@ -5,10 +5,17 @@
 * Resume
 * Projects
 * Contact
+* Order submit (login landing page)
+
+# Gated 
+* Order submit (login landing page)
+* Create Login
 
 # Non-Gated
 * Home page
 * Login
+* Resume
+* Projects
 * Request Login
 * Contact
 
