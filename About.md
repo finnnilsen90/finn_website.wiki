@@ -1,5 +1,7 @@
 # Goal
 Create a website that displays Finn's career and accomplishments.
+Have a gated flow that is able to take in website build orders.
+Have an admin flow to manage the website.
 
 # Technical Requirements
 * Hosting
