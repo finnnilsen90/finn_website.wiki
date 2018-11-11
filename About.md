@@ -13,7 +13,9 @@ Create a website that displays Finn's career and accomplishments.
 * Database
   * To store website data postgress sql will be used.
 * Tracking
-  * Google Analytics will be used to track website activity.   
+  * Google Analytics will be used to track website activity.  
+* Order submit (login landing page)
+* Create Login 
 
 # Pages
 * Login Page
