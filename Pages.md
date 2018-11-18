@@ -1,5 +1,5 @@
 # Outline
-* Home page 
+* Home page (landing page)
 * Login Page
 * Request login page
 * Resume
