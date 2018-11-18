@@ -15,6 +15,14 @@ This page outlines each library component and all the properties that are built 
                         text: 'what goes in the button'
                     }
                 }`
+* CSS Requirements
+   * Because the dropdown menu has absolute positioning there are very strict CSS requirements that need to be met in order for the menu to display consistently on each page. Below are the CSS settings for each hamburger menu. This is to ensure the menu is in the upper right hand corner of each page and the menu shows right below it. 
+`.ham_container {
+	margin:10px 20px 0 0;
+	display:block;
+	width:50px;
+	float:right;
+}`
 
 ## Button One
 General button using the primary color (blue) and secondary color (light blue) on hover.
