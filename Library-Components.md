@@ -24,6 +24,13 @@ This page outlines each library component and all the properties that are built 
 	float:right;
 }`
 
+## Message
+Component used to delivery messages to the user.
+* Props
+   * state: Tells component if its an error (red), an okay message (orange), or if it is a good message (green).
+   * class: allows to input a custom class.
+   * message: Lets the developer state the message. 
+
 ## Button One
 General button using the primary color (blue) and secondary color (light blue) on hover.
 * Props
