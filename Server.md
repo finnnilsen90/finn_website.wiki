@@ -4,7 +4,7 @@ This page outlines the basic details behind the server and how to work with the 
 ### Technical Details
 * Uses an [Express Framework](https://expressjs.com/).
 * Current production version does not have a gated flow, but other branches outlined below have gated logic that is intended for future use.
-- finn_website_1.0_gated
+      - finn_website_1.0_gated
 * The server is set up to run on Heroku.
 
 # Production Server
